@@ -1,9 +1,3 @@
-auto init = []() {
-    std::ios_base::sync_with_stdio(false);
-    std::cin.tie(NULL);
-    return 'c';
-}();
-
 class Solution {
 public:
     bool containsDuplicate(vector<int>& nums) {
