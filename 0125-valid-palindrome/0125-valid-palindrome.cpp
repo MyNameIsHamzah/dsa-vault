@@ -1,28 +1,33 @@
 class Solution {
 public:
     bool isPalindrome(string s) {
-        std::transform(s.begin(), s.end(), s.begin(), ::tolower);
+        int left{0};
+        int right {static_cast<int>(s.length())-1};
 
-        std::string formattedString;
-        std::string reversedString;
+        bool isValid{true};
+        while (left < right){
+            if (!isalnum(s[left]) || s[left] == ' '){
+                // std::cout << "has hit this condition on: "  <<  static_cast<char>(tolower(s[left]));
+                ++left;
+                continue;
+            }
+            if (!isalnum(s[right]) || s[right] == ' '){
+                --right;
+                continue;
+            }
+            
+            if (tolower(s[left]) == tolower(s[right])){
+                left++;
+                --right;
+            }
+            else{
+             std::cout << "l: " << static_cast<char>(tolower(s[left]));
+                std::cout << "r: " <<  static_cast<char>(tolower(s[right]));
 
-        for (size_t i{0}; i < s.length(); ++i){
-            if ((s[i] >= 'a' && s[i] <= 'z') ||( s[i] >= '0' && s[i] <= '9')){
-                formattedString.push_back(s[i]);
+                isValid = false;
+                break;
             }
         }
-
-        for (int i{static_cast<int>(formattedString.length()-1)}; i >= 0; --i){
-            reversedString.push_back(formattedString[i]);
-        }
-
-        std::cout << "b string:" << formattedString << "len" << formattedString.length() << "\n";
-        std::cout << "a string:" << reversedString <<  "len" << reversedString.length() << "\n";
-
-        if (formattedString == reversedString){
-            return true;
-        }
-
-    return false;
+        return isValid;
     }
 };
