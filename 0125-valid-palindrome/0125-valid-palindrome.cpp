@@ -7,7 +7,6 @@ public:
         bool isValid{true};
         while (left < right){
             if (!isalnum(s[left]) || s[left] == ' '){
-                // std::cout << "has hit this condition on: "  <<  static_cast<char>(tolower(s[left]));
                 ++left;
                 continue;
             }
@@ -21,9 +20,6 @@ public:
                 --right;
             }
             else{
-             std::cout << "l: " << static_cast<char>(tolower(s[left]));
-                std::cout << "r: " <<  static_cast<char>(tolower(s[right]));
-
                 isValid = false;
                 break;
             }
