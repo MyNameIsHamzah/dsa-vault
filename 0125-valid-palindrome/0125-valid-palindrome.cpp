@@ -20,10 +20,9 @@ public:
                 --right;
             }
             else{
-                isValid = false;
-                break;
+               return false;
             }
         }
-        return isValid;
+        return true;
     }
 };
