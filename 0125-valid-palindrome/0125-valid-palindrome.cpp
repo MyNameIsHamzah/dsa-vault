@@ -3,25 +3,14 @@ public:
     bool isPalindrome(string s) {
         int left{0};
         int right {static_cast<int>(s.length())-1};
-
-        bool isValid{true};
         while (left < right){
-            if (!isalnum(s[left])){
-                ++left;
-                continue;
+            while(left < right && !isalnum(s[left])){left++;}
+            while (left < right && !isalnum(s[right])){right--;}
+            if (tolower(s[left]) != tolower(s[right])){
+                return false;
             }
-            if (!isalnum(s[right])){
-                --right;
-                continue;
-            }
-            
-            if (tolower(s[left]) == tolower(s[right])){
-                left++;
-                --right;
-            }
-            else{
-               return false;
-            }
+            left++;
+            right--;
         }
         return true;
     }
