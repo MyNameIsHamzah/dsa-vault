@@ -5,7 +5,6 @@ public:
         int r{static_cast<int>(nums.size()-1)};
         while (l<=r){
             int mp{(r+l)/2};
-            cout << mp << " ";
             if (nums[mp] == target){
                 return mp;
             }
