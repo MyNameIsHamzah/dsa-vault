@@ -10,13 +10,10 @@ public:
             }
             else if (target > nums[mp]){
                 l = mp + 1;
-                continue;
             }
             else{
                 r = mp - 1;
-                continue;
             }
-
         }
         return -1;
     }
