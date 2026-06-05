@@ -4,7 +4,7 @@ public:
         int l{0};
         int r{static_cast<int>(nums.size()-1)};
         while (l<=r){
-            int mp{(r+l)/2};
+            int mp{(r+l+1) >> 1};
             if (nums[mp] == target){
                 return mp;
             }
@@ -12,7 +12,7 @@ public:
                 l = mp + 1;
                 continue;
             }
-            else if(target < nums[mp]){
+            else{
                 r = mp - 1;
                 continue;
             }
