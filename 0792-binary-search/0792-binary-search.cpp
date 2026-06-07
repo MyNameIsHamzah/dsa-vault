@@ -1,20 +1,20 @@
 class Solution {
 public:
-    int search(vector<int>& nums, int target) {
+    int search(vector<int>& nums, int target) { 
         int l{0};
         int r{static_cast<int>(nums.size()-1)};
-        while (l<=r){
-            int mp{(r+l+1) >> 1};
-            if (nums[mp] == target){
+        while (l <=r ){
+            int mp{ l + r >> 1};
+            if (target == nums[mp]){
                 return mp;
             }
             else if (target > nums[mp]){
                 l = mp + 1;
-            }
+            }        
             else{
                 r = mp - 1;
             }
-        }
-        return -1;
     }
+    return -1;
+}
 };
