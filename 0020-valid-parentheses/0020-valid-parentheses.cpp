@@ -1,32 +1,22 @@
 class Solution {
 public:
     bool isValid(string s) {
-        stack<char> brackets;
         if (s.length() % 2 != 0){
             return false;
         }
-        for (auto i{0}; i < s.length(); ++i){
-            if (s[i] == '{' || s[i] == '(' || s[i] == '['){
-                brackets.push(s[i]);
+        stack<char> stk;
+
+        for (auto c : s){
+            if(c == '{' || c == '(' ||c == '[' ){
+                stk.push(c);
             }
             else{
-                if (brackets.empty()){
+                if (stk.empty() || (c == '}' && stk.top() != '{') ||(c == ']' && stk.top() != '[') || (c == ')' && stk.top() != '(') ){
                     return false;
                 }
-                else if (brackets.top() == '{' && s[i] != '}'){
-                        return false;
-                }
-                else if (brackets.top() == '(' && s[i] != ')'){
-                        return false;
-                }
-                else if (brackets.top() == '[' && s[i] != ']'){
-                        return false;
-                }
-                else{
-                    brackets.pop();
+                stk.pop();  
                 }
             }
+            return stk.empty();
         }
-        return brackets.empty();
-    }
 };
