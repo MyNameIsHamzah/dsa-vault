@@ -18,8 +18,8 @@ public:
         }
         int leftDepth{depth(root->left)};
         int rightDepth{depth(root->right)};
-        ans = max(ans, leftDepth+rightDepth);
-        return max(leftDepth, rightDepth)+1;
+        ans = max(ans, leftDepth + rightDepth);
+        return max(leftDepth , rightDepth)+1;
     }
     int diameterOfBinaryTree(TreeNode* root) {
         depth(root);
