@@ -1,22 +1,19 @@
 class Solution {
 public:
-    int maxProfit(vector<int>& prices) {
-        size_t minPointer{0};
-        size_t maxPointer{1};
-        int maxProfit{0};
+int maxProfit(std::vector<int>& prices) {
+    int maxProfit {0};
+    int leftPointer {0};
+    int rightPointer {1};
 
-        while (maxPointer < prices.size()){
-            if(prices[minPointer] < prices[maxPointer]){
-                int range{prices[maxPointer] - prices[minPointer]};
-                if (range > maxProfit){
-                    maxProfit = range;
-                }
-            }
-            else{
-                minPointer = maxPointer;
-            }
-            maxPointer++;
+    while (rightPointer < prices.size()) {
+        if (prices[leftPointer] < prices[rightPointer]) {
+            maxProfit = std::max(maxProfit, prices[rightPointer] - prices[leftPointer]);
         }
-        return maxProfit;
+        else {
+            leftPointer = rightPointer;
         }
-    };
+        rightPointer++;
+    }
+    return maxProfit;
+}
+};
