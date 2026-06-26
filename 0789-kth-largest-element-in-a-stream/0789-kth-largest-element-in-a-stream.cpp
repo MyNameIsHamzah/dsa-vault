@@ -5,7 +5,7 @@ public:
     KthLargest(int k, vector<int>& nums): max{static_cast<size_t>(k)} {
         for (auto i : nums){
             pq.push(i);
-            if (pq.size() > k) pq.pop();
+            if (pq.size() > max)pq.pop();
         }
     }
     
