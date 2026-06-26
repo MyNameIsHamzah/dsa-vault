@@ -1,8 +1,8 @@
 class KthLargest {
 public:
     priority_queue<int,vector<int>,greater<int>> pq;
-    int max;
-    KthLargest(int k, vector<int>& nums): max{k} {
+    size_t max;
+    KthLargest(int k, vector<int>& nums): max{static_cast<size_t>(k)} {
         for (auto i : nums){
             pq.push(i);
             if (pq.size() > k) pq.pop();
