@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0001-two-sum) |
+| [0066-plus-one](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0217-contains-duplicate) |
 | [0747-min-cost-climbing-stairs](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0747-min-cost-climbing-stairs) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0202-happy-number) |
 ## Memoization
