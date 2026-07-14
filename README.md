@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0268-missing-number) |
 | [0747-min-cost-climbing-stairs](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0747-min-cost-climbing-stairs) |
 | [0792-binary-search](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0792-binary-search) |
 | [1127-last-stone-weight](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1127-last-stone-weight) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0268-missing-number) |
 ## String
 |  |
 | ------- |
@@ -33,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0217-contains-duplicate](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -53,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0268-missing-number) |
 | [0792-binary-search](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0792-binary-search) |
 ## Linked List
 |  |
@@ -131,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0268-missing-number) |
 ## Memoization
 |  |
 | ------- |
@@ -141,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0191-number-of-1-bits) |
+| [0268-missing-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0338-counting-bits) |
 ## Divide and Conquer
 |  |
