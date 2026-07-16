@@ -3,19 +3,16 @@ public:
     vector<vector<string>> groupAnagrams(vector<string>& strs) {
         unordered_map<string,vector<string>> mp;
         for (const auto& word: strs){
-            array<int,26> arr{};
+            string key(26,0);
             for (const char letter : word){
-                arr[letter - 'a']+=1;
-            }
-            string key;
-            for (const int i : arr){
-                key += to_string(i) + ",";
+                key[letter - 'a']+=1;
             }
             mp[key].push_back(word);
         }
         vector<vector<string>> result;
-        for (const auto& [key,value] : mp){
-            result.push_back(value);
+        result.reserve(mp.size());
+        for (auto& [key,value] : mp){
+            result.push_back(move(value));
         }
         return result;
     }
