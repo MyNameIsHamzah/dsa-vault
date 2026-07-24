@@ -4,13 +4,12 @@ public:
         int n {static_cast<int>(nums.size())};
         vector<int> res(n);
         vector<int> suff(n);
-        vector<int> pref(n);
 
-        pref[0] = 1;
+        res[0] = 1;
         suff[n-1] = 1;
 
         for (int i {1}; i < n; ++i){
-            pref[i] = pref[i-1] * nums[i-1];
+            res[i] = res[i-1] * nums[i-1];
         }
 
         for (int i {n-2}; i >= 0; --i){
@@ -18,7 +17,7 @@ public:
         }
 
         for (int i{0}; i < n; ++i){
-            res[i] = suff[i] * pref[i];
+            res[i] = suff[i] * res[i];
         }
 
         return res;
