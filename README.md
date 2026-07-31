@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0128-longest-consecutive-sequence](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0238-product-of-array-except-self) |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0217-contains-duplicate) |
@@ -185,4 +187,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0036-valid-sudoku) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
