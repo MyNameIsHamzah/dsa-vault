@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0020-valid-parentheses) |
+| [0155-min-stack](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0155-min-stack) |
 ## Binary Search
 |  |
 | ------- |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0155-min-stack) |
 | [0789-kth-largest-element-in-a-stream](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0789-kth-largest-element-in-a-stream) |
 ## Binary Search Tree
 |  |
