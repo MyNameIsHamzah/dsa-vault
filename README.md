@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0739-daily-temperatures) |
 | [0747-min-cost-climbing-stairs](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0747-min-cost-climbing-stairs) |
 | [0792-binary-search](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0792-binary-search) |
+| [0883-car-fleet](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0883-car-fleet) |
 | [1127-last-stone-weight](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1127-last-stone-weight) |
 ## Hash Table
 |  |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0347-top-k-frequent-elements) |
+| [0883-car-fleet](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0883-car-fleet) |
 ## Two Pointers
 |  |
 | ------- |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0155-min-stack) |
 | [0739-daily-temperatures](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0739-daily-temperatures) |
+| [0883-car-fleet](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0883-car-fleet) |
 ## Binary Search
 |  |
 | ------- |
@@ -227,4 +230,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0739-daily-temperatures) |
+| [0883-car-fleet](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0883-car-fleet) |
 <!---LeetCode Topics End-->
