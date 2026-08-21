@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0347-top-k-frequent-elements) |
+| [0739-daily-temperatures](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0739-daily-temperatures) |
 | [0747-min-cost-climbing-stairs](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0747-min-cost-climbing-stairs) |
 | [0792-binary-search](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0792-binary-search) |
 | [1127-last-stone-weight](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1127-last-stone-weight) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0020-valid-parentheses) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0155-min-stack) |
+| [0739-daily-temperatures](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0739-daily-temperatures) |
 ## Binary Search
 |  |
 | ------- |
@@ -221,4 +223,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0567-permutation-in-string) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
