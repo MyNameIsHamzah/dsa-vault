@@ -17,24 +17,32 @@ public:
 class Solution {
 public:
     Node* copyRandomList(Node* head) {
-        unordered_map<Node*,Node*>oldToCopy;
-        oldToCopy[nullptr] = nullptr;
+        if (head == nullptr) return nullptr;
+
         auto curr = head;
-        while(curr != nullptr){
-            if(oldToCopy.find(curr) == oldToCopy.end()){
-                oldToCopy[curr] = new Node(0);
+        while (curr != nullptr){
+            auto currCopy = new Node(curr->val);
+            currCopy->next = curr->next;
+            curr->next = currCopy;
+            curr = currCopy->next;
+        }
+        auto newHead = head->next;
+        curr = head;
+        while (curr != nullptr){
+            if(curr->random != nullptr){
+                curr->next->random = curr->random->next;// why is it next?
             }
-            oldToCopy[curr]->val = curr->val;
-            if(oldToCopy.find(curr->next) == oldToCopy.end()){
-                oldToCopy[curr->next] = new Node(0);
-            }
-            oldToCopy[curr]->next = oldToCopy[curr->next];
-            if(oldToCopy.find(curr->random) == oldToCopy.end()){
-                oldToCopy[curr->random] = new Node(0);
-            }
-            oldToCopy[curr]->random = oldToCopy[curr->random];
+            curr = curr->next->next;
+        }
+        curr = head;
+        while (curr != nullptr){
+            auto newCurr = curr->next;
+            curr->next = newCurr->next;
+            if (newCurr->next != nullptr){
+                newCurr->next = newCurr->next->next;
+                }
             curr = curr->next;
         }
-        return oldToCopy[head];
+        return newHead;
     }
 };
