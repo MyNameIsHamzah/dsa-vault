@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0128-longest-consecutive-sequence) |
+| [0138-copy-list-with-random-pointer](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0217-contains-duplicate) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0021-merge-two-sorted-lists) |
+| [0138-copy-list-with-random-pointer](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0206-reverse-linked-list) |
