@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0200-number-of-islands](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0268-missing-number) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0110-balanced-binary-tree) |
+| [0200-number-of-islands](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0572-subtree-of-another-tree) |
@@ -149,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0200-number-of-islands](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0226-invert-binary-tree) |
 ## Binary Tree
 |  |
@@ -236,10 +239,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0036-valid-sudoku) |
 | [0074-search-a-2d-matrix](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0074-search-a-2d-matrix) |
+| [0200-number-of-islands](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0200-number-of-islands) |
 ## Union-Find
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0200-number-of-islands) |
 ## Greedy
 |  |
 | ------- |
