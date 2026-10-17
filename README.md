@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0049-group-anagrams) |
+| [0054-spiral-matrix](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0074-search-a-2d-matrix) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -251,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0695-max-area-of-island) |
@@ -280,4 +282,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0014-longest-common-prefix) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
