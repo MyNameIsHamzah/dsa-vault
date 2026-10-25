@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0907-koko-eating-bananas](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0907-koko-eating-bananas) |
 | [1036-rotting-oranges](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1036-rotting-oranges) |
 | [1127-last-stone-weight](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1127-last-stone-weight) |
+| [1833-find-the-highest-altitude](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1833-find-the-highest-altitude) |
 | [2502-sort-the-people](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2502-sort-the-people) |
 | [3534-count-almost-equal-pairs-i](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3534-count-almost-equal-pairs-i) |
 ## Hash Table
@@ -264,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0238-product-of-array-except-self) |
 | [0304-range-sum-query-2d-immutable](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0304-range-sum-query-2d-immutable) |
+| [1833-find-the-highest-altitude](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1833-find-the-highest-altitude) |
 ## Matrix
 |  |
 | ------- |
