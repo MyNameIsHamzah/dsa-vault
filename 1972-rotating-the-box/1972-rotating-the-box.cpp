@@ -13,14 +13,10 @@ public:
                     empty_slot--;
                 }
             }
-        }
-
-        for (int r = 0; r < rows; ++r){
-            for (int c = 0; c < cols; ++c){
-                res[c][rows-1-r] = boxGrid[r][c];
+            for (int nc = 0; nc < cols; ++nc){
+                res[nc][rows-1-r] = boxGrid[r][nc];
             }
         }
-
         return res;
     }
 };
