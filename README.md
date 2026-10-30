@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0792-binary-search](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0792-binary-search) |
 | [0883-car-fleet](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0883-car-fleet) |
 | [0907-koko-eating-bananas](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0907-koko-eating-bananas) |
+| [1014-k-closest-points-to-origin](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1014-k-closest-points-to-origin) |
 | [1036-rotting-oranges](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1036-rotting-oranges) |
 | [1055-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1055-pairs-of-songs-with-total-durations-divisible-by-60) |
 | [1127-last-stone-weight](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1127-last-stone-weight) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0347-top-k-frequent-elements) |
 | [0883-car-fleet](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0883-car-fleet) |
+| [1014-k-closest-points-to-origin](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1014-k-closest-points-to-origin) |
 | [1741-sort-array-by-increasing-frequency](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1741-sort-array-by-increasing-frequency) |
 | [2502-sort-the-people](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2502-sort-the-people) |
 | [3534-count-almost-equal-pairs-i](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3534-count-almost-equal-pairs-i) |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0347-top-k-frequent-elements) |
 | [0789-kth-largest-element-in-a-stream](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0789-kth-largest-element-in-a-stream) |
+| [1014-k-closest-points-to-origin](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1014-k-closest-points-to-origin) |
 | [1127-last-stone-weight](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1127-last-stone-weight) |
 ## Data Stream
 |  |
@@ -238,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0268-missing-number) |
+| [1014-k-closest-points-to-origin](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1014-k-closest-points-to-origin) |
 ## Memoization
 |  |
 | ------- |
@@ -256,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0190-reverse-bits](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0191-number-of-1-bits) |
 | [0347-top-k-frequent-elements](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0347-top-k-frequent-elements) |
+| [1014-k-closest-points-to-origin](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1014-k-closest-points-to-origin) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -270,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0347-top-k-frequent-elements) |
+| [1014-k-closest-points-to-origin](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1014-k-closest-points-to-origin) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -325,4 +331,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3534-count-almost-equal-pairs-i](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3534-count-almost-equal-pairs-i) |
+## Geometry
+|  |
+| ------- |
+| [1014-k-closest-points-to-origin](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1014-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [1014-k-closest-points-to-origin](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1014-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
