@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0268-missing-number) |
+| [0289-game-of-life](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0289-game-of-life) |
 | [0304-range-sum-query-2d-immutable](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0304-range-sum-query-2d-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0347-top-k-frequent-elements) |
 | [0417-pacific-atlantic-water-flow](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0417-pacific-atlantic-water-flow) |
@@ -292,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0074-search-a-2d-matrix) |
 | [0130-surrounded-regions](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0200-number-of-islands) |
+| [0289-game-of-life](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0289-game-of-life) |
 | [0304-range-sum-query-2d-immutable](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0304-range-sum-query-2d-immutable) |
 | [0417-pacific-atlantic-water-flow](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0417-pacific-atlantic-water-flow) |
 | [0695-max-area-of-island](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0695-max-area-of-island) |
@@ -327,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0054-spiral-matrix) |
+| [0289-game-of-life](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0289-game-of-life) |
 ## Enumeration
 |  |
 | ------- |
