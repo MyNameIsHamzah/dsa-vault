@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0567-permutation-in-string) |
 | [1023-time-based-key-value-store](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1023-time-based-key-value-store) |
 | [2502-sort-the-people](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2502-sort-the-people) |
+| [2800-minimum-string-length-after-removing-substrings](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2800-minimum-string-length-after-removing-substrings) |
 ## Sorting
 |  |
 | ------- |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0155-min-stack) |
 | [0739-daily-temperatures](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0739-daily-temperatures) |
 | [0883-car-fleet](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0883-car-fleet) |
+| [2800-minimum-string-length-after-removing-substrings](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2800-minimum-string-length-after-removing-substrings) |
 ## Binary Search
 |  |
 | ------- |
@@ -335,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0054-spiral-matrix) |
 | [0289-game-of-life](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0289-game-of-life) |
+| [2800-minimum-string-length-after-removing-substrings](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2800-minimum-string-length-after-removing-substrings) |
 ## Enumeration
 |  |
 | ------- |
