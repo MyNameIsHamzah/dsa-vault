@@ -8,7 +8,7 @@ public:
         iota(idx.begin(),idx.end(),0);
 
         vector<int> points;
-        for (string sentence : report){
+        for (string& sentence : report){
             int count = 0;
             string word;
             stringstream ss (sentence);
