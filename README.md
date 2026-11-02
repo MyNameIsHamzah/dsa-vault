@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1833-find-the-highest-altitude](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1833-find-the-highest-altitude) |
 | [1972-rotating-the-box](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1972-rotating-the-box) |
 | [2502-sort-the-people](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2502-sort-the-people) |
+| [2603-reward-top-k-students](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2603-reward-top-k-students) |
 | [3534-count-almost-equal-pairs-i](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3534-count-almost-equal-pairs-i) |
 ## Hash Table
 |  |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1469-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1469-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1741-sort-array-by-increasing-frequency](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1741-sort-array-by-increasing-frequency) |
 | [2502-sort-the-people](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2502-sort-the-people) |
+| [2603-reward-top-k-students](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2603-reward-top-k-students) |
 | [3534-count-almost-equal-pairs-i](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3534-count-almost-equal-pairs-i) |
 ## String
 |  |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1023-time-based-key-value-store](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1023-time-based-key-value-store) |
 | [1469-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1469-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [2502-sort-the-people](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2502-sort-the-people) |
+| [2603-reward-top-k-students](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2603-reward-top-k-students) |
 | [2800-minimum-string-length-after-removing-substrings](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2800-minimum-string-length-after-removing-substrings) |
 ## Sorting
 |  |
@@ -102,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1014-k-closest-points-to-origin](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1014-k-closest-points-to-origin) |
 | [1741-sort-array-by-increasing-frequency](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1741-sort-array-by-increasing-frequency) |
 | [2502-sort-the-people](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2502-sort-the-people) |
+| [2603-reward-top-k-students](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2603-reward-top-k-students) |
 | [3534-count-almost-equal-pairs-i](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3534-count-almost-equal-pairs-i) |
 ## Two Pointers
 |  |
@@ -235,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0789-kth-largest-element-in-a-stream](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0789-kth-largest-element-in-a-stream) |
 | [1014-k-closest-points-to-origin](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1014-k-closest-points-to-origin) |
 | [1127-last-stone-weight](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1127-last-stone-weight) |
+| [2603-reward-top-k-students](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2603-reward-top-k-students) |
 ## Data Stream
 |  |
 | ------- |
