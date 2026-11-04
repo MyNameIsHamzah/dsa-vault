@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2502-sort-the-people](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2502-sort-the-people) |
 | [2603-reward-top-k-students](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2603-reward-top-k-students) |
 | [2800-minimum-string-length-after-removing-substrings](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2800-minimum-string-length-after-removing-substrings) |
+| [3019-furthest-point-from-origin](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3019-furthest-point-from-origin) |
 ## Sorting
 |  |
 | ------- |
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0347-top-k-frequent-elements) |
 | [1055-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1055-pairs-of-songs-with-total-durations-divisible-by-60) |
 | [1469-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1469-minimum-number-of-steps-to-make-two-strings-anagram) |
+| [3019-furthest-point-from-origin](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3019-furthest-point-from-origin) |
 | [3534-count-almost-equal-pairs-i](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3534-count-almost-equal-pairs-i) |
 ## Quickselect
 |  |
