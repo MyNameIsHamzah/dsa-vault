@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0567-permutation-in-string) |
+| [0657-robot-return-to-origin](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0657-robot-return-to-origin) |
 | [1023-time-based-key-value-store](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1023-time-based-key-value-store) |
 | [1469-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1469-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [2502-sort-the-people](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2502-sort-the-people) |
@@ -347,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0054-spiral-matrix) |
 | [0289-game-of-life](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0289-game-of-life) |
+| [0657-robot-return-to-origin](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0657-robot-return-to-origin) |
 | [2800-minimum-string-length-after-removing-substrings](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2800-minimum-string-length-after-removing-substrings) |
 ## Enumeration
 |  |
