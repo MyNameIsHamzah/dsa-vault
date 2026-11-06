@@ -1,27 +1,18 @@
 class Solution {
 public:
     int compress(vector<char>& chars) {
-        int i = 0;
-        int j = 0;
+        int i = 0, w = 0;
         string s;
-        while (j < chars.size()){
-            if (chars[j] != chars[i]){
-                int diff = j - i;
-                s += chars[i];
-                if( diff > 1) s += to_string(diff);
-                i = j;
+        while (i < chars.size()){
+            int j = i;
+            while ( j < chars.size() && chars[j] == chars[i]) j++;
+            chars[w++] = chars[i];
+            if (j - i > 1){
+                for (char c : to_string(j-i)){chars[w++] = c;}
             }
-            if (j == chars.size() - 1){
-                int diff  = j - i + 1;
-                s += chars[i];
-                if( diff > 1) s += to_string(diff);
-            }
-            j++;
+            i = j;
         }
-        for (int i =0; i < s.size(); ++i){
-            chars[i] = s[i];
-        }
-        chars.resize(s.size());
-        return chars.size();
+        // chars.resize(w);
+        return w;
     }
 };
