@@ -18,12 +18,10 @@ public:
             }
             j++;
         }
-        cout << s;
         for (int i =0; i < s.size(); ++i){
             chars[i] = s[i];
         }
         chars.resize(s.size());
-
         return chars.size();
     }
 };
