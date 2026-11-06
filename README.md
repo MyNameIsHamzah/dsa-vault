@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0424-longest-repeating-character-replacement) |
+| [0443-string-compression](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0567-permutation-in-string) |
 | [0657-robot-return-to-origin](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0657-robot-return-to-origin) |
 | [1023-time-based-key-value-store](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1023-time-based-key-value-store) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0143-reorder-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0202-happy-number) |
+| [0443-string-compression](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0567-permutation-in-string) |
 | [1972-rotating-the-box](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1972-rotating-the-box) |
 ## Dynamic Programming
