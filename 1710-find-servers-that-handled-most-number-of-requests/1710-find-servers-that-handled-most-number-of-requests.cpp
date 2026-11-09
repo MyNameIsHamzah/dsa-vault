@@ -1,9 +1,5 @@
 class Solution {
 public:
-    // struct Comparator {
-    //     bool operator()()
-    // };
-    //end time : id
     vector<int> busiestServers(int k, vector<int>& arrival, vector<int>& load) {
         priority_queue<pair<int,int>, vector<pair<int,int>>, greater<pair<int,int>>> pq;
         set<int> idle;
@@ -25,7 +21,6 @@ public:
             if (idle.empty()) continue;
             
             pq.push({arrival[i]+load[i], *it});
-            cout << *it << "\n";
             res[*it]++;
             maxCount = max(res[*it], maxCount);
             idle.erase(*it);
