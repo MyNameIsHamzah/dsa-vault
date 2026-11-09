@@ -14,12 +14,12 @@ public:
                 pq.pop();
                 idle.insert(top.second);
             }
+            if (idle.empty()) continue;
+
             auto it = idle.lower_bound(i%k);
             if (it == idle.end()){
                 it  = idle.begin();
-            }
-            if (idle.empty()) continue;
-            
+            }            
             pq.push({arrival[i]+load[i], *it});
             res[*it]++;
             maxCount = max(res[*it], maxCount);
