@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1972-rotating-the-box](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1972-rotating-the-box) |
 | [2502-sort-the-people](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2502-sort-the-people) |
 | [2603-reward-top-k-students](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2603-reward-top-k-students) |
+| [3372-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3372-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3534-count-almost-equal-pairs-i](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3534-count-almost-equal-pairs-i) |
 | [4041-climbing-stairs-ii](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/4041-climbing-stairs-ii) |
 ## Hash Table
