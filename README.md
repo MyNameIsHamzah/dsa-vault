@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2603-reward-top-k-students](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2603-reward-top-k-students) |
 | [3372-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3372-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3534-count-almost-equal-pairs-i](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3534-count-almost-equal-pairs-i) |
+| [3644-minimum-positive-sum-subarray](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3644-minimum-positive-sum-subarray) |
 | [4041-climbing-stairs-ii](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/4041-climbing-stairs-ii) |
 ## Hash Table
 |  |
@@ -313,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0304-range-sum-query-2d-immutable](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0304-range-sum-query-2d-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0560-subarray-sum-equals-k) |
 | [1833-find-the-highest-altitude](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1833-find-the-highest-altitude) |
+| [3644-minimum-positive-sum-subarray](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3644-minimum-positive-sum-subarray) |
 ## Matrix
 |  |
 | ------- |
@@ -347,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0567-permutation-in-string) |
+| [3644-minimum-positive-sum-subarray](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3644-minimum-positive-sum-subarray) |
 ## Monotonic Stack
 |  |
 | ------- |
