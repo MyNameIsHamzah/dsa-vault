@@ -12,9 +12,6 @@ public:
             else countOdd++;
 
         }
-        cout << countOdd << "\n";
-        cout << countEven << "\n";
-
     return (countOdd*countEven) % 1000000007;
     }
 };
