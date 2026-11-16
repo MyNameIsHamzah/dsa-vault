@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1055-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1055-pairs-of-songs-with-total-durations-divisible-by-60) |
 | [1127-last-stone-weight](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1127-last-stone-weight) |
 | [1396-count-servers-that-communicate](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1396-count-servers-that-communicate) |
+| [1631-number-of-sub-arrays-with-odd-sum](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
 | [1710-find-servers-that-handled-most-number-of-requests](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1710-find-servers-that-handled-most-number-of-requests) |
 | [1741-sort-array-by-increasing-frequency](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1741-sort-array-by-increasing-frequency) |
 | [1833-find-the-highest-altitude](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1833-find-the-highest-altitude) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0338-counting-bits](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0338-counting-bits) |
 | [0747-min-cost-climbing-stairs](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0747-min-cost-climbing-stairs) |
+| [1631-number-of-sub-arrays-with-odd-sum](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
 | [4041-climbing-stairs-ii](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/4041-climbing-stairs-ii) |
 ## Stack
 |  |
@@ -268,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0268-missing-number) |
 | [1014-k-closest-points-to-origin](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1014-k-closest-points-to-origin) |
+| [1631-number-of-sub-arrays-with-odd-sum](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
 ## Memoization
 |  |
 | ------- |
@@ -313,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0238-product-of-array-except-self) |
 | [0304-range-sum-query-2d-immutable](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0304-range-sum-query-2d-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0560-subarray-sum-equals-k) |
+| [1631-number-of-sub-arrays-with-odd-sum](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
 | [1833-find-the-highest-altitude](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1833-find-the-highest-altitude) |
 | [3644-minimum-positive-sum-subarray](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3644-minimum-positive-sum-subarray) |
 ## Matrix
