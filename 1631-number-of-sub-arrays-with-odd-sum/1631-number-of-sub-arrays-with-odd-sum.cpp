@@ -1,17 +1,14 @@
 class Solution {
 public:
     int numOfSubarrays(vector<int>& arr) {
-        vector<int> pSum(arr.size());
+        long long posCount = 1; // start from 0 counts as even
+        long long negCount = 0;
         int sum = 0;
-        long long countOdd = 0;
-        long long countEven = 1;
-
-        for (int i = 0; i < arr.size(); ++i){  
-            sum += arr[i];
-            if (sum % 2 == 0) countEven++;
-            else countOdd++;
-
+        for (int n : arr){
+            sum += n;
+            if (sum % 2 == 0) posCount++;
+            else negCount++;
         }
-    return (countOdd*countEven) % 1000000007;
+        return (posCount*negCount) % 1000000007;
     }
 };
