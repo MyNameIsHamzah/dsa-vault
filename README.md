@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1741-sort-array-by-increasing-frequency](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1741-sort-array-by-increasing-frequency) |
 | [1833-find-the-highest-altitude](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1833-find-the-highest-altitude) |
 | [1972-rotating-the-box](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1972-rotating-the-box) |
+| [2227-sum-of-subarray-ranges](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2227-sum-of-subarray-ranges) |
 | [2502-sort-the-people](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2502-sort-the-people) |
 | [2603-reward-top-k-students](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2603-reward-top-k-students) |
 | [3372-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3372-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0155-min-stack) |
 | [0739-daily-temperatures](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0739-daily-temperatures) |
 | [0883-car-fleet](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0883-car-fleet) |
+| [2227-sum-of-subarray-ranges](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2227-sum-of-subarray-ranges) |
 | [2800-minimum-string-length-after-removing-substrings](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2800-minimum-string-length-after-removing-substrings) |
 ## Binary Search
 |  |
@@ -364,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0739-daily-temperatures](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0739-daily-temperatures) |
 | [0883-car-fleet](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0883-car-fleet) |
+| [2227-sum-of-subarray-ranges](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2227-sum-of-subarray-ranges) |
 ## Trie
 |  |
 | ------- |
