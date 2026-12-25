@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0304-range-sum-query-2d-immutable](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0304-range-sum-query-2d-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0347-top-k-frequent-elements) |
 | [0417-pacific-atlantic-water-flow](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0417-pacific-atlantic-water-flow) |
+| [0498-diagonal-traverse](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0498-diagonal-traverse) |
 | [0560-subarray-sum-equals-k](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0560-subarray-sum-equals-k) |
 | [0695-max-area-of-island](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0695-max-area-of-island) |
 | [0739-daily-temperatures](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0739-daily-temperatures) |
@@ -342,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0289-game-of-life](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0289-game-of-life) |
 | [0304-range-sum-query-2d-immutable](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0304-range-sum-query-2d-immutable) |
 | [0417-pacific-atlantic-water-flow](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0417-pacific-atlantic-water-flow) |
+| [0498-diagonal-traverse](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0498-diagonal-traverse) |
 | [0695-max-area-of-island](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0695-max-area-of-island) |
 | [1036-rotting-oranges](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1036-rotting-oranges) |
 | [1396-count-servers-that-communicate](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1396-count-servers-that-communicate) |
@@ -381,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0054-spiral-matrix) |
 | [0289-game-of-life](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0289-game-of-life) |
+| [0498-diagonal-traverse](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0498-diagonal-traverse) |
 | [0657-robot-return-to-origin](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0657-robot-return-to-origin) |
 | [1710-find-servers-that-handled-most-number-of-requests](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1710-find-servers-that-handled-most-number-of-requests) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2361-calculate-digit-sum-of-a-string) |
