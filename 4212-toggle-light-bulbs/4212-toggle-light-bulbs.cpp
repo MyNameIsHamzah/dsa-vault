@@ -6,8 +6,8 @@ public:
             arr[bulb] = !(arr[bulb]);
         }
         vector<int> res;
-        for (int i =0; i < 101; ++i){
-            if (arr[i]) res.push_back(i);
+        for (int i =1; i < 101; ++i){
+            if (arr[i]) res.emplace_back(i);
         }
         return res;
     }
