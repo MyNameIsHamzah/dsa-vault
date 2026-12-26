@@ -23,11 +23,3 @@ public:
         return res;
     }
 };
-
-
-        //calculate which rows/cols/diags can hit king
-            // the same row
-            // the same col
-            // diagonals ((+1,+1), (-1,-1), (-1,+1), (1,-1))
-            // only the closest queen on each dimension can hit the king, ones behind cannot
-            // if not in any of these dims then not pssible
