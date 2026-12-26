@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1036-rotting-oranges](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1036-rotting-oranges) |
 | [1055-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1055-pairs-of-songs-with-total-durations-divisible-by-60) |
 | [1127-last-stone-weight](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1127-last-stone-weight) |
+| [1342-queens-that-can-attack-the-king](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1342-queens-that-can-attack-the-king) |
 | [1396-count-servers-that-communicate](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1396-count-servers-that-communicate) |
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
 | [1710-find-servers-that-handled-most-number-of-requests](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1710-find-servers-that-handled-most-number-of-requests) |
@@ -349,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0498-diagonal-traverse](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0498-diagonal-traverse) |
 | [0695-max-area-of-island](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0695-max-area-of-island) |
 | [1036-rotting-oranges](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1036-rotting-oranges) |
+| [1342-queens-that-can-attack-the-king](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1342-queens-that-can-attack-the-king) |
 | [1396-count-servers-that-communicate](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1396-count-servers-that-communicate) |
 | [1972-rotating-the-box](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1972-rotating-the-box) |
 ## Union-Find
@@ -388,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0289-game-of-life](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0289-game-of-life) |
 | [0498-diagonal-traverse](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0498-diagonal-traverse) |
 | [0657-robot-return-to-origin](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0657-robot-return-to-origin) |
+| [1342-queens-that-can-attack-the-king](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1342-queens-that-can-attack-the-king) |
 | [1710-find-servers-that-handled-most-number-of-requests](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1710-find-servers-that-handled-most-number-of-requests) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [2800-minimum-string-length-after-removing-substrings](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2800-minimum-string-length-after-removing-substrings) |
