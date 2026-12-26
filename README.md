@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3534-count-almost-equal-pairs-i](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3534-count-almost-equal-pairs-i) |
 | [3644-minimum-positive-sum-subarray](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3644-minimum-positive-sum-subarray) |
 | [4041-climbing-stairs-ii](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/4041-climbing-stairs-ii) |
+| [4212-toggle-light-bulbs](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/4212-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2502-sort-the-people](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2502-sort-the-people) |
 | [2603-reward-top-k-students](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2603-reward-top-k-students) |
 | [3534-count-almost-equal-pairs-i](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3534-count-almost-equal-pairs-i) |
+| [4212-toggle-light-bulbs](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/4212-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -121,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2502-sort-the-people](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2502-sort-the-people) |
 | [2603-reward-top-k-students](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2603-reward-top-k-students) |
 | [3534-count-almost-equal-pairs-i](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3534-count-almost-equal-pairs-i) |
+| [4212-toggle-light-bulbs](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/4212-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -388,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1710-find-servers-that-handled-most-number-of-requests](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1710-find-servers-that-handled-most-number-of-requests) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [2800-minimum-string-length-after-removing-substrings](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2800-minimum-string-length-after-removing-substrings) |
+| [4212-toggle-light-bulbs](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/4212-toggle-light-bulbs) |
 ## Enumeration
 |  |
 | ------- |
