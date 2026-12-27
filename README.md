@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1036-rotting-oranges](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1036-rotting-oranges) |
 | [1055-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1055-pairs-of-songs-with-total-durations-divisible-by-60) |
 | [1127-last-stone-weight](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1127-last-stone-weight) |
+| [1272-invalid-transactions](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1272-invalid-transactions) |
 | [1342-queens-that-can-attack-the-king](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1342-queens-that-can-attack-the-king) |
 | [1396-count-servers-that-communicate](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1396-count-servers-that-communicate) |
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0609-find-duplicate-file-in-system](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0609-find-duplicate-file-in-system) |
 | [1023-time-based-key-value-store](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1023-time-based-key-value-store) |
 | [1055-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1055-pairs-of-songs-with-total-durations-divisible-by-60) |
+| [1272-invalid-transactions](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1272-invalid-transactions) |
 | [1469-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1469-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1741-sort-array-by-increasing-frequency](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1741-sort-array-by-increasing-frequency) |
 | [2502-sort-the-people](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2502-sort-the-people) |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0609-find-duplicate-file-in-system](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0609-find-duplicate-file-in-system) |
 | [0657-robot-return-to-origin](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0657-robot-return-to-origin) |
 | [1023-time-based-key-value-store](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1023-time-based-key-value-store) |
+| [1272-invalid-transactions](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1272-invalid-transactions) |
 | [1469-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1469-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [2502-sort-the-people](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2502-sort-the-people) |
@@ -125,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0347-top-k-frequent-elements) |
 | [0883-car-fleet](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0883-car-fleet) |
 | [1014-k-closest-points-to-origin](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1014-k-closest-points-to-origin) |
+| [1272-invalid-transactions](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1272-invalid-transactions) |
 | [1741-sort-array-by-increasing-frequency](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1741-sort-array-by-increasing-frequency) |
 | [2502-sort-the-people](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2502-sort-the-people) |
 | [2603-reward-top-k-students](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2603-reward-top-k-students) |
