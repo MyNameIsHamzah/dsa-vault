@@ -10,7 +10,6 @@ public:
     };
 
     vector<string> invalidTransactions(vector<string>& transactions) {
-        // using transactionInfo = tuple<int,bool,string>;
         unordered_map<string,vector<transactionInfo>> mp;
         vector<string> res;
         for (int i = 0; i < transactions.size(); ++i){
@@ -27,12 +26,7 @@ public:
             if(mp.contains(data[0])){ //check for clash of clans!
                 auto& theData = mp[data[0]];
                 for (auto& info : theData){
-                    // int time = info.time;
-                    // string city = get<2>(tple);
-
                     if ((abs(info.time-stoi(data[1])) <= 60 ) && info.city != data[3]){
-                        //need to be careful of double counting entries.
-                        // cout << "clash when " << data[1] << " " << get<0>(tple) << "\n";
                         info.clash = true;
                         hadClash = true;
                     }
@@ -46,7 +40,6 @@ public:
         } 
         for (auto& [key,value] : mp){ //string vec(pair(int,tuple))
             for (auto& info : value){
-                cout << info.id << " ";
                 if(info.clash == true || info.amount > 1000)res.push_back(transactions[info.id]);
             }
         }
@@ -54,16 +47,15 @@ public:
     }
 };
 
-/*
-psued
-name, time, amount, city
-we want to store invalid transactions only
-    - if amount > 1000
-    - if transaction.time <=  prevTransaction.time +60 with same name
+/* pseud
+initially tried unordered_map<string,vector<tuple>>
+then tried unordered_map<string,vector<pair<int,tuple>>>
+then realised i need all the metadata and changed my approach
+    - i was pushing only clashes to map
+    - decided to push all so needed all data
+REALISED I COULD USE A STRUCT
+    -unordered_map<string,vector<struct>>
+    - history was made
 
-approach:
-    // store all trasactions per name
-    // logic on inserting a new transaction? 
-    // map of
 
 */
