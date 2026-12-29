@@ -2,9 +2,7 @@ class Solution {
 public:
     int minLights(vector<int>& lights) {
         vector<vector<int>> intervals;
-        // vector<int> test {0,0,1,0,0,0,1,0,0,1,0,0};
-        // lights = move(test);
-                int totalLights = lights.size();
+        int totalLights = lights.size();
 
         for (int i = 0; i < totalLights; ++i){
             if (lights[i] > 0){
@@ -28,7 +26,6 @@ public:
                             else break;
                         }
                         intervals.push_back(p);
-                   
                     }
                 }
                 else{
@@ -57,12 +54,10 @@ public:
 
 
         for (int v : dark){
-            cout << v << " ";
             for (int i = 0; i < v; ++i){
                 if(i + 1 < v){
                     res++;
-                    --v;
-                    --v;
+                    v-=2;
                     continue;
                 }
                     res++;
