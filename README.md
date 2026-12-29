@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3644-minimum-positive-sum-subarray](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3644-minimum-positive-sum-subarray) |
 | [4041-climbing-stairs-ii](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/4041-climbing-stairs-ii) |
 | [4212-toggle-light-bulbs](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/4212-toggle-light-bulbs) |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/4330-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -344,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
 | [1833-find-the-highest-altitude](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1833-find-the-highest-altitude) |
 | [3644-minimum-positive-sum-subarray](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3644-minimum-positive-sum-subarray) |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/4330-minimum-lights-to-illuminate-a-road) |
 ## Matrix
 |  |
 | ------- |
