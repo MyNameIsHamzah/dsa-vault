@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1741-sort-array-by-increasing-frequency](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1741-sort-array-by-increasing-frequency) |
 | [1833-find-the-highest-altitude](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1833-find-the-highest-altitude) |
 | [1972-rotating-the-box](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1972-rotating-the-box) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2227-sum-of-subarray-ranges](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2227-sum-of-subarray-ranges) |
 | [2502-sort-the-people](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2502-sort-the-people) |
 | [2603-reward-top-k-students](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2603-reward-top-k-students) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1272-invalid-transactions](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1272-invalid-transactions) |
 | [1469-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1469-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1741-sort-array-by-increasing-frequency](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1741-sort-array-by-increasing-frequency) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2502-sort-the-people](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2502-sort-the-people) |
 | [2603-reward-top-k-students](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2603-reward-top-k-students) |
 | [3534-count-almost-equal-pairs-i](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3534-count-almost-equal-pairs-i) |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1023-time-based-key-value-store](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1023-time-based-key-value-store) |
 | [1272-invalid-transactions](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1272-invalid-transactions) |
 | [1469-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1469-minimum-number-of-steps-to-make-two-strings-anagram) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [2502-sort-the-people](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2502-sort-the-people) |
 | [2603-reward-top-k-students](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2603-reward-top-k-students) |
@@ -328,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1055-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1055-pairs-of-songs-with-total-durations-divisible-by-60) |
 | [1396-count-servers-that-communicate](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1396-count-servers-that-communicate) |
 | [1469-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1469-minimum-number-of-steps-to-make-two-strings-anagram) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/2163-kth-distinct-string-in-an-array) |
 | [3019-furthest-point-from-origin](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3019-furthest-point-from-origin) |
 | [3534-count-almost-equal-pairs-i](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/3534-count-almost-equal-pairs-i) |
 ## Quickselect
