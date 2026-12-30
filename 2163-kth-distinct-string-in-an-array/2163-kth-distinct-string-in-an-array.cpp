@@ -1,26 +1,13 @@
 class Solution {
 public:
     string kthDistinct(vector<string>& arr, int k) {
-        unordered_map<string,pair<int,int>> mp;
-        for (int i = 0; i <arr.size(); i++){
-            mp[arr[i]].first = i;
-            mp[arr[i]].second++;
+        unordered_map<string,int>mp;
+        for(auto& s : arr){
+            mp[s]++;
+        };
+        for (auto& s : arr){
+            if (mp[s] == 1 && --k == 0)return s;
         }
-        if (mp.empty()) return "";
-        vector<pair<int,int>> res;
-        for (auto& [key,value] : mp){
-            if(value.second == 1) res.push_back(value);
-        }
-        sort(res.begin(), res.end());
-        for (auto& p : res){
-            cout << p.first << " " << p.second << "\n";
-        }
-        if (res.size() < k) return "";
-        return arr[res[k-1].first];
+        return "";
     }
 };
-
-/* structure
-string : pair<idx,count>?
-
-*/
