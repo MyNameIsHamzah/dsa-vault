@@ -182,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0278-first-bad-version) |
 | [0792-binary-search](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0792-binary-search) |
 | [0907-koko-eating-bananas](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0907-koko-eating-bananas) |
 | [1023-time-based-key-value-store](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/1023-time-based-key-value-store) |
@@ -445,4 +446,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0056-merge-intervals) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/MyNameIsHamzah/dsa-vault/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
