@@ -8,7 +8,6 @@ public:
             }
         }
         int c = 0;
-        cout << nums.size();
         for (int i = nums.size()-1; i >= 0; --i){
             if(c == 1 && nums[i]>0) return i;
             if (nums[i]>0){c++;}
